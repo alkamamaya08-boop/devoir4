@@ -1,91 +1,173 @@
 body{
- background-color: #f4f4f4;
-  font-family: verdana, sans-serif;
-  padding:0%;
-  margin: 0%;
- 
+
+ background-color:#f4f4f4;
+
+ /* ✅ Fond clair conforme à l'esprit du devoir. */
+
+ font-family:verdana,sans-serif;
+
+ /* ✅ Bonne police pour le texte. */
+
+ padding:0;
+ margin:0;
 }
 
-header {
-  background-color: #3498db;
-  text-align: center;
-  font-size: 20px;
-  font-family: verdana, sans-serif;
-  font-weight:bold;
-  letter-spacing: 2px;
-  padding: 20px 0;
-  color: white;
-  word-spacing: 2px;
-  line-height: 1.5;
- }
+header{
 
- .article {
-    background-color: white
-    border-radius: 10px;
-    border: 1px solid #e0e0e0;
-    width: 93%;
-    margin: 30px auto;
-    padding: 30px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
-    font-family: verdana, sans-serif;
-    font-size: 17px;
- }
- h2{
+ background-color:#3498db;
 
-    color :#2c3e50;
-    font-family: verdana, sans-serif;
-    font-weight: bold;
-    letter-spacing: 4x;
-    text-align: center;
-    font-size: 35px;
-    word-spacing: 2px;
-    line-height: 1.5;
- }
+ /* ✅ Couleur conforme au sujet. */
 
- .gray {
+ text-align:center;
 
-    font-style: italic;
-    color: gray;
-    font-family: verdana, sans-serif;;
-    letter-spacing: 2px;
-    font-size: 15px;
-    word-spacing: 2px;
-    line-height: 1.5;
- }
- .pink{
-    color: black;
-    font-family: verdana, sans-serif;
-    font-size: 17px;
-    word-spacing: 2px;
-    line-height: 1.5;
-    text-decoration: underline;
- }
- .blue{
-    color: black;
-    font-family: verdana, sans-serif;
-    font-size: 17px;
-    word-spacing: 2px;
-    line-height: 1.5;
-    text-decoration:line-through ;
- }
- 
- .bold{
+ padding:20px 0;
 
-color: black;
-    font-family: verdana, sans-serif;
-    font-size: 17px;
-    word-spacing: 2px;
-    line-height: 1.5;
-    font-weight: bold;
- }
-  footer{
+ color:white;
 
-  background-color: #3498db;
-  text-align: center;
-  font-size: 17px;
-  font-family: verdana, sans-serif;
-  padding: 30px;
-  color: white;
-  line-height: 1.5;
+ /* ✅ Très bonne présentation du header. */
 
-  }
+ font-size:20px;
+ font-family:verdana,sans-serif;
+ font-weight:bold;
+
+ /* ✅ Letter-spacing utilisé. */
+
+ letter-spacing:2px;
+
+ word-spacing:2px;
+ line-height:1.5;
+}
+
+.article{
+
+    /* ❌ Il manque un point-virgule après background-color:white
+       Cette erreur empêche border-radius d'être interprété correctement. */
+
+    background-color:white
+
+    border-radius:10px;
+
+    /* ❌ Le border-radius risque donc de ne pas fonctionner à cause de l'erreur précédente. */
+
+    border:1px solid #e0e0e0;
+
+    width:93%;
+
+    margin:30px auto;
+
+    padding:30px;
+
+    /* ✅ Très bonne utilisation de box-shadow. */
+
+    box-shadow:0 4px 8px rgba(0,0,0,0.05);
+
+    font-family:verdana,sans-serif;
+    font-size:17px;
+}
+
+h2{
+
+    color:#2c3e50;
+
+    /* ✅ Bonne couleur. */
+
+    font-family:verdana,sans-serif;
+    font-weight:bold;
+
+    /* ❌ Petite faute de frappe :
+       letter-spacing:4x;
+       doit être : 4px */
+
+    letter-spacing:4x;
+
+    text-align:center;
+
+    font-size:35px;
+
+    word-spacing:2px;
+    line-height:1.5;
+}
+
+.gray{
+
+    font-style:italic;
+
+    color:gray;
+
+    /* ✅ Les informations auteur/date sont bien différenciées. */
+
+    font-family:verdana,sans-serif;
+
+    letter-spacing:2px;
+
+    font-size:15px;
+
+    word-spacing:2px;
+
+    line-height:1.5;
+}
+
+.pink{
+
+    color:black;
+
+    /* ✅ Texte souligné correctement. */
+
+    text-decoration:underline;
+
+    font-family:verdana,sans-serif;
+    font-size:17px;
+    word-spacing:2px;
+    line-height:1.5;
+}
+
+.blue{
+
+    color:black;
+
+    /* ✅ Texte barré correctement. */
+
+    text-decoration:line-through;
+
+    font-family:verdana,sans-serif;
+    font-size:17px;
+    word-spacing:2px;
+    line-height:1.5;
+}
+
+.bold{
+
+    /* ✅ Texte en gras correctement réalisé. */
+
+    font-weight:bold;
+
+    color:black;
+    font-family:verdana,sans-serif;
+    font-size:17px;
+    word-spacing:2px;
+    line-height:1.5;
+}
+
+footer{
+
+  background-color:#3498db;
+
+  /* ✅ Footer conforme au sujet. */
+
+  text-align:center;
+
+  color:white;
+
+  padding:30px;
+
+  font-size:17px;
+
+  font-family:verdana,sans-serif;
+
+  line-height:1.5;
+}
+
+/* ⚠ Il manque :
+   - text-align: justify pour les paragraphes.
+   - word-spacing sur le texte principal.
+*/

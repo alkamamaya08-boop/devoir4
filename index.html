@@ -1,54 +1,123 @@
 <!DOCTYPE html>
+<!-- ✅ Très bien, le doctype est correctement déclaré. -->
+
 <html lang="fr">
+<!-- ✅ La langue du document est correctement définie en français. -->
+
 <head>
     <meta charset="UTF-8">
+    <!-- ✅ Encodage correct. -->
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ✅ Adaptation aux appareils mobiles. -->
+
     <title>example of a simple HTML and css page</title>
+    <!-- ⚠ Le titre fonctionne, mais il serait préférable d'utiliser un titre plus représentatif,
+         par exemple : "Blog de Créativité". -->
+
     <link rel="stylesheet" href="style.css">
+    <!-- ✅ Le fichier CSS est correctement lié. -->
 </head>
+
 <body>
-    <header>
-        <h1 id="blog-title">Blog de Créativité</h1> 
-    </header>
-    <main>
+
+<header>
+    <!-- ✅ Header présent. -->
+
+    <h1 id="blog-title">Blog de Créativité</h1>
+    <!-- ✅ Un seul h1 : excellent. -->
+</header>
+
+<main>
+<!-- ✅ Très bien d'utiliser la balise <main>. -->
+
 <section class="article">
-   <h2 >Les Secrets De La Créativité</h2>
-   
+
+   <!-- ✅ Premier article. -->
+
+   <h2>Les Secrets De La Créativité</h2>
+
+   <!-- ✅ Le titre de l'article est correctement placé dans un h2. -->
+
    <p class="gray">Publié par : Claire Lemoine</p>
    <p class="gray">Le : 28 Juillet 2025.</p>
-   
-   <p>
-    <div class="pink" style="display: inline;"> La Créativité</div> n’est pas seulement une capacité innée, mais elle peut être développée.
-   </p>
-   
-   <p>
-   <div style= "display: inline;">Les meilleures idées viennent souvent dans des moments de réflexion profonde.</div> <div class="blue" style="display: inline;">Le processus créatif  peut être long et frustrant.</div>
-   </p>
-   <p>
-   <div style="display: inline;">Pour</div> <div class ="bold" style="display: inline;">stimuler votre créativité,</div> il est essentiel de sortir des sentiers battus et de s’inspirer des expériences quotidiennes.
-  </p>
-</section >
 
-<section class ="article">
-<h2 >Voyager Pour S’inspirer</h2>
+   <p>
+
+    <!-- ❌ Attention : une balise <div> ne doit pas être placée à l'intérieur d'un <p>.
+         Utilisez plutôt un <span> lorsqu'il s'agit de texte. -->
+
+    <div class="pink" style="display: inline;">La Créativité</div>
+    n’est pas seulement une capacité innée, mais elle peut être développée.
+
+   </p>
+
+   <p>
+
+   <!-- ❌ Même remarque : remplacer les <div> par des <span>. -->
+
+   <div style="display: inline;">Les meilleures idées viennent souvent dans des moments de réflexion profonde.</div>
+
+   <div class="blue" style="display: inline;">Le processus créatif peut être long et frustrant.</div>
+
+   </p>
+
+   <p>
+
+   <!-- ❌ Même remarque concernant les <div> dans un paragraphe. -->
+
+   <div style="display: inline;">Pour</div>
+
+   <div class="bold" style="display: inline;">stimuler votre créativité,</div>
+
+   il est essentiel de sortir des sentiers battus et de s’inspirer des expériences quotidiennes.
+
+   </p>
+
+</section>
+
+<section class="article">
+
+<!-- ✅ Deuxième article présent. -->
+
+<h2>Voyager Pour S’inspirer</h2>
 
 <p class="gray">Publié par : Antoine Durand</p>
+
 <p class="gray">Le : 22 Juillet 2025</p>
 
+<p>
+
+<!-- ❌ Même remarque : utiliser des <span> au lieu des <div>. -->
+
+<div style="display: inline;">Le voyage est un excellent moyen de nourrir sa créativité.</div>
+
+<div class="blue" style="display: inline;">Les destinations lointaines offrent une multitude d’idées.</div>
+
+</p>
 
 <p>
-     <div style="display: inline;">Le voyage est un excellent moyen de nourrir sa créativité.</div> <div class="blue" style="display: inline;">Les destinations lointaines offrent une multitude d’idées.</div></p>
-<p>Explorer de nouvelles cultures permet de voir le monde sous un autre angle. Voyager nous permet de prendre du recul sur nos habitudes quotidiennes.</p>
+Explorer de nouvelles cultures permet de voir le monde sous un autre angle.
+Voyager nous permet de prendre du recul sur nos habitudes quotidiennes.
+</p>
 
-</section >
+</section>
 
+<footer id="footer">
 
-<footer  id="footer">
+    <!-- ✅ Footer présent avec les informations demandées. -->
+
     <p>© 2025 Blog de Créativité. Tous droits réservés.</p>
+
     <p>ab._.informatique</p>
 
 </footer>
 
-    </main>
-    </body>
+</main>
+
+</body>
+
 </html>
+<!-- Bravo pour votre travail !  Votre structure HTML est bien réalisée et vous avez respecté la majorité des consignes du devoir. Votre code est propre, bien présenté et montre une bonne compréhension des bases du HTML et du CSS. Il reste seulement quelques erreurs de syntaxe et de bonnes pratiques à corriger (notamment l'utilisation des <div> dans les paragraphes et quelques petites fautes CSS). Continuez à pratiquer, vous progressez très bien !
+
+Bon courage pour la suite de la formation et continuez ainsi ! -->
